@@ -1,0 +1,1 @@
+# master-branch-ni-test.yml-natijasi-bilan-himoyalang
